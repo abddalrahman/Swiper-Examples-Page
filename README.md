@@ -30,10 +30,10 @@ A single-page static website built using pure HTML and CSS, created on **April 2
 
 - index.html
 - README.md
-  - assets
-    - css
-      - main.css
-    - images
+- assets
+  - css
+    - main.css
+  - images
 
 ## 📌 Notes
 
