@@ -1,0 +1,656 @@
+:root{
+	--f-sm: 14px;
+	--f-main: 16px;
+	--f-md: 20px;
+	--f-lg: 24px;
+	--f-xl: 28px;
+	--f-xxl: 30px;
+	--f-xxxl: 40px;
+	--f-vxl: 60px;
+	
+	@media screen and (max-width:1200px) {
+		--f-sm: 13px;
+		--f-main: 15px;
+		--f-md: 18px;
+		--f-lg: 20px;
+		--f-xl: 22px;
+		--f-xxl: 24px;
+		--f-xxxl: 32px;
+		--f-vxl: 40px;
+	}
+
+	@media screen and (max-width:991px) {
+		--f-sm: 12px;
+		--f-main: 14px;
+		--f-md: 16px;
+		--f-lg: 18px;
+		--f-xl: 20px;
+		--f-xxl: 22px;
+		--f-xxxl: 24px;
+		--f-vxl: 28px;
+	}
+
+	@media screen and (max-width:765px) {
+		--f-sm: 11px;
+		--f-main: 13px;
+		--f-md: 14px;
+		--f-lg: 16px;
+		--f-xl: 18px;
+		--f-xxl: 20px;
+		--f-xxxl: 22px;
+		--f-vxl: 24px;
+	}
+}
+
+*{
+	box-sizing: border-box;
+}
+body{
+	margin: 0px;
+	font-family: 'HK Grotesk', sans-serif;
+	font-size: var(--f-main);
+}
+a{
+	text-decoration: none;
+}
+img{
+	max-width: 100%;
+}
+ul{
+	list-style: none;
+}
+.container{
+	width: 80%;
+	margin: 0px auto;
+	min-width: 340px;
+}
+
+
+/* swiper customais -----------*/
+
+.swip-conten{
+	margin-block: 20px 100px;
+}
+.swiper-pagination{
+	overflow: hidden;
+	border-radius: 40px;
+	-webkit-border-radius: 40px;
+	-moz-border-radius: 40px;
+	-ms-border-radius: 40px;
+	-o-border-radius: 40px;
+}
+/* main swip */
+.main-swip {
+	position: relative;
+}
+.main-swip .slide-content{
+	background-color: #212844;
+	padding: 40px 8%;
+	overflow: hidden;
+	position: relative;
+	display: flex;
+	justify-content: space-between;
+	border-radius: 20px;
+	-webkit-border-radius: 20px;
+	-moz-border-radius: 20px;
+	-ms-border-radius: 20px;
+	-o-border-radius: 20px;
+}
+.main-swip .slide-content::before,
+.main-swip .slide-content::after{
+	content: '';
+	position: absolute;
+	width: 550px;
+  height: 550px;
+  top: -350px;
+  right: -12px;
+	background-color: #2C3454;
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+}
+.main-swip .slide-content::after{
+	width: 590px;
+  height: 590px;
+  top: -370px;
+	background-color: transparent;
+  right: -32px;
+	border: 1px solid #2C3454;
+}
+.main-swip .slide-content .slider-text{
+	max-width: 58%;
+	display: flex;
+	flex-direction: column;
+	position: relative;
+	z-index: 10;
+}
+.main-swip .slide-content .slider-text span{
+	color: #fff;
+	font-size: var(--f-xxl);
+	font-weight: 600;
+	margin-bottom: 30px;
+}
+.main-swip .slide-content .slider-text span:nth-child(2){
+	font-size: var(--f-vxl);
+	font-weight: 700;
+}
+.main-swip .slide-content .slide-image{
+	width: 40%;
+	height: 100%;
+	display: flex;
+	position: relative;
+	z-index: 2;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+}
+.main-swip .slide-content .slide-image::before,
+.main-swip .slide-content .slide-image::after{
+	content: '';
+	position: absolute;
+	width: 200px;
+  height: 200px;
+  bottom: -160px;
+  right: 175px;
+	z-index: -1;
+	background-color: #2C3454;
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+}
+.main-swip .slide-content .slide-image::after{
+	width: 220px;
+  height: 220px;
+  bottom: -170px;
+  right: 165px;
+	background-color: transparent;
+	border: 1px solid #2C3454;
+}
+.main-swip .swip-top .main-swip-points{
+	width: fit-content;
+	height: fit-content;
+	bottom: 40px;
+	left: 8%;
+	display: flex;
+	align-items: center;
+}
+.main-swip .swip-top .main-swip-points .swiper-pagination-bullet{
+	background-color: #fff;
+	opacity: 1;
+	transition: width 0.3s;
+	-webkit-transition: width 0.3s;
+	-moz-transition: width 0.3s;
+	-ms-transition: width 0.3s;
+	-o-transition: width 0.3s;
+}
+.main-swip .swip-top .main-swip-points .swiper-pagination-bullet-active,
+.top-categories-swip .swip-top-categories .swiper-pagination-bullet-active,
+.electronics-brands-swip .swip-electronics-brands .swiper-pagination-bullet-active{
+	width: 20px;
+	height: 7px;
+	border-radius: 50px;
+	-webkit-border-radius: 50px;
+	-moz-border-radius: 50px;
+	-ms-border-radius: 50px;
+	-o-border-radius: 50px;
+}
+.arrow-left,
+.arrow-rigth{
+  width: 50px;
+  height: 50px;
+  background:#F3F9FB;
+  border: 7px solid #fff;
+  opacity: 1;
+  left: 10px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+
+	@media screen and (max-width:765px) {
+		top: calc(100% - 23px);
+		left: calc(100% - 90px);
+		width: 35px;
+		height: 35px;
+	}
+}
+.arrow-left::after,
+.arrow-rigth::after{
+  width: 10px;
+  font-size: var(--f-md);
+  top: 50%;
+  left: 50%;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+}
+.arrow-rigth{
+	left: unset;
+  right: 10px;
+	
+	@media screen and (max-width:765px) {
+		left: calc(100% - 45px);
+		right: unset;
+	}
+}
+
+/* top-categories------------- */
+.top-categories-slides,
+.electronics-brands-slides,
+.daily-essentials-slides{
+	padding-block: 60px;
+}
+.top-categories-slides > div{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 140px;
+}
+.top-categories-slides > div a{
+	color: #222222;
+	line-height: 20px;
+	font-weight: 500;
+}
+.top-categories-slides div div{
+	height: 140px;
+	width: 140px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 20px;
+	background-color: #f5f5f5;
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+}
+.top-categories-slides div div img{
+	max-width: 50%;
+}
+.top-categories-swip .swip-top-categories .swiper-pagination-bullet,
+.electronics-brands-swip .swip-electronics-brands .swiper-pagination-bullet{
+	background-color: #008ECC;
+	transition: width 0.3s;
+	-webkit-transition: width 0.3s;
+	-moz-transition: width 0.3s;
+	-ms-transition: width 0.3s;
+	-o-transition: width 0.3s;
+}
+
+/* electronics-brands */
+.electronics-brands-slides > div{
+	display: flex;
+	justify-content: center;
+	padding: 15px;
+	overflow: hidden;
+	border-radius: 10px;
+	-webkit-border-radius: 10px;
+	-moz-border-radius: 10px;
+	-ms-border-radius: 10px;
+	-o-border-radius: 10px;
+}
+.electronics-brands-slides > div::before,
+.electronics-brands-slides > div::after{
+  content: '';
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  top: -100px;
+  right: -50px;
+  background-color: #404040;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  z-index: -1;
+}
+.electronics-brands-slides > div::after{
+	width: 270px;
+  height: 270px;
+	top: -110px;
+	right: -60px;
+	border: 1px solid #404040;
+	background-color: transparent;
+}
+.electronics-brands-slides > div.fasf::before{
+	background-color: #F6DE8D;
+}
+.electronics-brands-slides > div.fasf::after{
+	border-color: #F6DE8D;	
+}
+.electronics-brands-slides > div.lime::before{
+	background-color: #FFD1B0;
+}
+.electronics-brands-slides > div.lime::after{
+	border-color: #FFD1B0;
+}
+.electronics-brands-slides > div.dark{
+	background-color: #313131;
+}
+.electronics-brands-slides > div.fasf{
+	background-color: #FFF3CC;
+}
+.electronics-brands-slides > div.lime{
+	background-color: #FFECDF;
+}
+.electronics-brands-slides > div > img{
+	width: 40%;
+	height: 180px;
+}
+.electronics-brands-slides div .electronics-slide-content{
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	width: 55%;
+	align-items: start;
+}
+.electronics-brands-slides div .electronics-slide-content a:first-of-type {
+	width: fit-content;
+  background:#494949;
+  padding:10px 20px;
+  font-size: var(--f-sm);
+  color: #fff;
+  letter-spacing: 10%;
+  border-radius: 7px;
+  -webkit-border-radius: 7px;
+  -moz-border-radius: 7px;
+  -ms-border-radius: 7px;
+  -o-border-radius: 7px;
+}
+.electronics-brands-slides div .electronics-slide-content a.realme {
+	background-color: #F6DE8D;
+	color: #222;
+}
+.electronics-brands-slides div .electronics-slide-content a.xiaomi {
+	background-color: #FFD1B0;
+	color: #222;
+}
+
+.electronics-brands-slides div .electronics-slide-content img{
+	max-width: 115px;
+	max-height: 60px;
+	margin-block: 20px;
+}
+.electronics-brands-slides div .electronics-slide-content span:last-of-type{
+	font-weight: 600;
+	font-size: var(--f-lg);
+	line-height: 30px;
+	color: #222;
+}
+.electronics-brands-slides div .electronics-slide-content span.c-fff{
+	color: #fff;
+}
+
+/* daily-essentials */
+.daily-essentials-slides{
+	padding-bottom: 100px;
+}
+.daily-essentials-slides > div{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.daily-essentials-slides > div a{
+	background-color: #F5F5F5;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 158px;
+	height: 158px;
+	margin-bottom: 20px;
+	border-radius: 20px;
+	-webkit-border-radius: 20px;
+	-moz-border-radius: 20px;
+	-ms-border-radius: 20px;
+	-o-border-radius: 20px;
+}
+.daily-essentials-slides > div span:first-of-type{
+	margin-bottom: 10px;
+	font-weight: 600;
+	line-height: 20px;
+	color: #666;
+}
+.daily-essentials-slides > div span:last-of-type{
+	line-height: 20px;
+	font-weight: 700;
+	font-size: var(--f-md);
+	color: #222;
+}
+
+/* edit swiper buttons */
+.daily-essentials-swip .swiper-button-prev,
+.daily-essentials-swip .swiper-button-next{
+	width: 40px ;
+	height: 40px ;
+	background-color: #f5f5f5;
+	top: calc(100% + -38px);
+	inset-inline-start: 100px;
+	box-shadow: 0px 0px 6px 0px rgba(0, 0, 0, 0.15);
+	border-radius: 4px;
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	-ms-border-radius: 4px;
+	-o-border-radius: 4px;
+}
+.daily-essentials-swip .swiper-button-prev{
+	inset-inline-start: 44px;
+}
+.daily-essentials-swip .swiper-button-prev::after,
+.daily-essentials-swip .swiper-button-next::after{
+	font-size: var(--f-main);
+}
+
+
+/* header section ---------------*/
+
+.top-info{
+	background-color: #F5F5F5;
+	font-size: var(--f-sm);
+	line-height: 14px;
+	color: #666;
+}
+.top-info ul a,
+.nav-content ul a{
+	color: #666;
+	display: flex;
+	position: relative;
+	align-items: center;
+}
+.top-info ul li:not(:last-of-type) a,
+.nav-content ul li:not(:last-of-type) a{
+	border-right: 1px solid #D9D9D9;
+	padding-right: 15px;
+	@media screen and (max-width:765px) {
+		padding-right: 5px;
+	}
+}
+.top-info a img,
+.nav-content a img{
+	padding-right: 10px;
+}
+.top-info a span{
+	padding-left: 5px;
+}
+nav{
+	border-bottom: 1px solid #EDEDED;
+	padding-block: 10px;
+	margin-bottom: 30px;
+	font-weight: 700;
+}
+nav h1{
+	font-size: var(--f-xl);
+	color: #008ECC;
+}
+.top-info-content,
+.nav-content{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+@media screen and (max-width:765px) {
+	.top-info-content{
+		flex-direction: column;
+		justify-content: unset;
+		align-items: unset;
+		padding-block: 10px;
+	}
+}
+.top-info-content ul,
+.nav-content ul{
+	display: flex;
+	align-items: center;
+	padding-inline-start: 0px;
+}
+.top-info-content ul{
+	line-height: 18px;
+}
+.top-info-content ul .w-600{
+	font-weight: 600;
+}
+.top-info-content ul li:not(:last-of-type),
+.nav-content ul li:not(:last-of-type){
+	margin-right: 20px;
+
+	@media screen and (max-width:765px) {
+		margin-right: 5px;
+	}
+}
+
+/* swip-identification ---------------- */
+.swip-identification-content{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-block: 10px;
+}
+.swip-identification-content h2{
+	margin-block: 0px;
+	font-size: var(--f-lg);
+	color: #666;
+}
+.swip-identification-content h2 a{
+	color: #008ECC;
+}
+.swip-identification-content > a{
+	line-height: 18px;
+	color: #222;
+	display: flex;
+	align-items: center;
+}
+.swip-identification-content > a span{
+	margin-left: 5px;
+	color: #008ECC;
+}
+
+/* footer section */
+footer{
+	background-color: #008ECC;
+	color: #fff;
+	position: relative;
+	overflow: hidden;
+}
+footer::before{
+	content: '';
+	position: absolute;
+	width: 400px;
+	height: 400px;
+	top: -100px;
+	right: -130px;
+	background-color: #05ABF3;
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+}
+footer::after{
+	content: '';
+	position: absolute;
+	width: 440px;
+	height: 440px;
+	top: -120px;
+	right: -150px;
+	border: 1px solid #05ABF3;
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-ms-border-radius: 50%;
+	-o-border-radius: 50%;
+}
+.footer-content{
+	display: flex;
+	gap: 30px;
+	flex-wrap: wrap;
+	border-bottom: 1px solid #05ABF3;
+	padding-block: 50px;
+}
+.footer-content .piece{
+	flex: 1;
+	min-width: 220px;
+	position: relative;
+	z-index: 10;
+}
+.footer-content .piece:first-of-type{
+	flex: 2;
+	min-width: 340px;
+}
+
+.footer-content .piece h2{
+	font-size: var(--f-xxxl);
+	line-height: 18px;
+	font-weight: 400;
+}
+.footer-content .piece h3{
+	font-size: var(--f-md);
+	line-height: 20px;
+	font-weight: 700;
+}
+.footer-content .piece:not(:first-of-type) h3{
+	font-weight: 600;
+	padding-bottom: 10px;
+	border-bottom: 3px solid #fff;
+	width: fit-content;
+}
+.footer-content .piece i{
+	font-size: var(--f-lg);
+}
+.footer-content .piece div{
+	display: flex;
+	margin-bottom: 15px;
+	font-weight: 500;
+	line-height: 20px;
+}
+.footer-content .piece > a:first-of-type{
+	margin-right: 40px;
+}
+.footer-content div > span span{
+	display: block;
+	margin-left: 10px;
+	margin-bottom: 5px;
+}
+.footer-content .piece ul{
+	list-style: disc;
+	padding: 0px 0px 0px 15px;
+}
+.footer-content .piece ul li{
+	margin-bottom: 15px;
+}
+.footer-content .piece ul li a{
+	color: #fff;
+}
+.copyright{
+	padding-block: 40px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
